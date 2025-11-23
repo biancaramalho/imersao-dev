@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "The Sims 4",
+    "year": 2014,
+    "characters": ["Bella Goth", "Mortimer Goth", "Cassandra Goth"],
+    "description": "Simulador de vida que permite criar e controlar pessoas virtuais, construir casas e viver histórias únicas. O jogo mais popular entre mulheres, oferecendo liberdade criativa total.",
+    "genre": "Simulação",
+    "image": "images/sims4.jpg",
+    "color": "linear-gradient(135deg, #10b981, #0d9488)"
+  },
+  {
+    "id": 2,
+    "title": "Animal Crossing: New Horizons",
+    "year": 2020,
+    "characters": ["Isabelle", "Tom Nook", "K.K. Slider"],
+    "description": "Jogo relaxante de simulação de vida em uma ilha paradisíaca. Construa sua comunidade, decore sua casa e faça amizade com adoráveis moradores animais.",
+    "genre": "Simulação",
+    "image": "images/animal-crossing.jpg",
+    "color": "linear-gradient(135deg, #4ade80, #06b6d4)"
+  },
+  {
+    "id": 3,
+    "title": "Stardew Valley",
+    "year": 2016,
+    "characters": ["Abigail", "Haley", "Emily", "Penny"],
+    "description": "RPG de fazenda indie onde você herda uma propriedade rural. Cultive, crie animais, explore cavernas e construa relacionamentos com os moradores da cidade.",
+    "genre": "RPG/Simulação",
+    "image": "images/stardew.jpg",
+    "color": "linear-gradient(135deg, #f59e0b, #ea580c)"
+  },
+  {
+    "id": 4,
+    "title": "Minecraft",
+    "year": 2011,
+    "characters": ["Steve", "Alex", "Villagers"],
+    "description": "Jogo sandbox de construção e sobrevivência. Explore mundos infinitos, construa estruturas incríveis e deixe sua criatividade fluir em um universo de blocos.",
+    "genre": "Sandbox",
+    "image": "images/minecraft.jpg",
+    "color": "linear-gradient(135deg, #16a34a, #65a30d)"
+  },
+  {
+    "id": 5,
+    "title": "Genshin Impact",
+    "year": 2020,
+    "characters": ["Lumine", "Paimon", "Zhongli", "Raiden Shogun"],
+    "description": "RPG de ação em mundo aberto com gráficos anime. Explore o vasto mundo de Teyvat, colete personagens únicos e desvende mistérios épicos.",
+    "genre": "RPG/Ação",
+    "image": "images/genshin.jpg",
+    "color": "linear-gradient(135deg, #a855f7, #ec4899)"
+  },
+  {
+    "id": 6,
+    "title": "Pokémon Sword/Shield",
+    "year": 2019,
+    "characters": ["Pikachu", "Charizard", "Eevee", "Lucario"],
+    "description": "Aventura RPG onde você captura e treina criaturas fantásticas. Torne-se um mestre Pokémon explorando a região de Galar e seus ginásios.",
+    "genre": "RPG",
+    "image": "images/pokemon.jpg",
+    "color": "linear-gradient(135deg, #ef4444, #eab308)"
+  },
+  {
+    "id": 7,
+    "title": "Disney Dreamlight Valley",
+    "year": 2022,
+    "characters": ["Mickey Mouse", "Elsa", "Moana", "Wall-E"],
+    "description": "Simulação de vida mágica com personagens Disney e Pixar. Restaure um vale encantado, cultive, decore e viva aventuras ao lado de seus personagens favoritos.",
+    "genre": "Simulação",
+    "image": "images/disney.jpg",
+    "color": "linear-gradient(135deg, #3b82f6, #a855f7)"
+  },
+  {
+    "id": 8,
+    "title": "Life is Strange",
+    "year": 2015,
+    "characters": ["Max Caulfield", "Chloe Price", "Rachel Amber"],
+    "description": "Aventura narrativa episódica com poder de voltar no tempo. Tome decisões que afetam a história enquanto desvenda mistérios em uma cidade costeira.",
+    "genre": "Aventura",
+    "image": "images/life-is-strange.jpg",
+    "color": "linear-gradient(135deg, #6366f1, #3b82f6)"
+  },
+  {
+    "id": 9,
+    "title": "Overcooked! 2",
+    "year": 2018,
+    "characters": ["Chefs", "Onion King", "Kevin"],
+    "description": "Jogo cooperativo caótico de culinária. Trabalhe em equipe para preparar e servir pratos em cozinhas cada vez mais malucas e desafiadoras.",
+    "genre": "Party/Cooperativo",
+    "image": "images/overcooked.jpg",
+    "color": "linear-gradient(135deg, #f87171, #fb923c)"
+  },
+  {
+    "id": 10,
+    "title": "Hades",
+    "year": 2020,
+    "characters": ["Zagreus", "Megaera", "Thanatos", "Nyx"],
+    "description": "Roguelike de ação baseado na mitologia grega. Escape do submundo em batalhas frenéticas, desbloqueie poderes divinos e descubra uma história envolvente.",
+    "genre": "Roguelike/Ação",
+    "image": "images/hades.jpg",
+    "color": "linear-gradient(135deg, #dc2626, #7c3aed)"
+  },
+  {
+    "id": 11,
+    "title": "Fortnite",
+    "year": 2017,
+    "characters": ["Jonesy", "Ramirez", "Peely", "Drift"],
+    "description": "Battle royale colorido e dinâmico. Construa estruturas, colete armas e seja o último sobrevivente em uma ilha cheia de ação e eventos especiais.",
+    "genre": "Battle Royale",
+    "image": "images/fortnite.jpg",
+    "color": "linear-gradient(135deg, #2563eb, #7c3aed)"
+  },
+  {
+    "id": 12,
+    "title": "Skyrim",
+    "year": 2011,
+    "characters": ["Dragonborn", "Lydia", "Paarthurnax", "Alduin"],
+    "description": "RPG épico de mundo aberto em um universo medieval fantástico. Explore masmorras, domine magias, enfrente dragões e forje seu próprio destino.",
+    "genre": "RPG",
+    "image": "images/skyrim.jpg",
+    "color": "linear-gradient(135deg, #475569, #1e40af)"
+  }
+]
